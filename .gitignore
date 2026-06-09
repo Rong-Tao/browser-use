@@ -1,0 +1,21 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Playwright
+playwright-report/
+.playwright/
+
+# Runtime state (per-session tab registry & lock)
+scripts/.current_tab.json
+scripts/.current_tab.lock
+
+# Local agent/editor settings (machine-specific, may contain private allowlists)
+.claude/settings.local.json
+
+# OS
+.DS_Store

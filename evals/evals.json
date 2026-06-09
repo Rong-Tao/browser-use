@@ -1,0 +1,30 @@
+{
+  "skill_name": "browser-use",
+  "notes": "Browser automation is hard to run in parallel isolated subagents (they contend for the same Chrome on port 9222 and need the user's real logins/display). Treat these as scripted manual walkthroughs rather than a fully parallel benchmark.",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Open github.com/anthropics in my browser and tell me the names of the pinned repositories listed on that page.",
+      "expected_output": "Launches/attaches Chrome, navigates, reads the page (text or selector mode), and reports the repo names — without re-logging-in.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Go to bing.com, search for 'playwright cdp', and give me the titles of the first three results.",
+      "expected_output": "Fills the search box (#sb_form_q), submits (clicks the visible search icon, not the hidden submit), reads the results page back, and returns three titles. Verifies the navigation happened from the URL/page, not from the click's return value.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "I think I'm logged into my Gmail in Chrome — can you check how many unread emails are in my inbox?",
+      "expected_output": "Reuses the existing logged-in session. If it lands on content, reports the count (likely via screenshot since Gmail is JS-heavy). If it hits a login wall, it stops and asks the user to sign in rather than typing credentials.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "Take a screenshot of news.ycombinator.com so I can see the current front page.",
+      "expected_output": "Navigates and saves a PNG, then reads/presents it. Demonstrates the screenshot command as the 'Read (image)' tool.",
+      "files": []
+    }
+  ]
+}

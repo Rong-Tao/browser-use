@@ -1,0 +1,27 @@
+[project]
+# NOTE: "browser-use" is already taken on PyPI/GitHub by a popular, unrelated
+# project. Pick a distinct name here before publishing (e.g. "cdp-drive").
+name = "browser-use"
+version = "0.1.0"
+description = "Drive your real, already-logged-in Chrome from the command line over CDP."
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Rong", email = "trsjtu17@gmail.com" }]
+keywords = ["chrome", "cdp", "playwright", "browser-automation", "cli", "devtools-protocol"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Environment :: Console",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = [
+    "playwright>=1.58.0",
+    "typer>=0.24.1",
+    "rich>=13.0.0",
+]
+
+[project.scripts]
+browser-use = "main:app"
+
+[tool.uv]
+package = false
