@@ -1,6 +1,9 @@
 # browser-use —— 用命令行驱动你自己已登录的真 Chrome
 
-> 🇬🇧 English: [README.md](README.md)
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/lang-English-lightgrey?style=for-the-badge" alt="English"></a>
+  <a href="README_CN.md"><img src="https://img.shields.io/badge/lang-简体中文-red?style=for-the-badge" alt="简体中文"></a>
+</p>
 
 一个**与具体网站无关**的小命令行工具,通过 Chrome DevTools 协议(CDP,9222 端口)
 接管你**已经打开、已经登录**的 Chrome,让你(或 LLM agent)读页面、填表单、点击、

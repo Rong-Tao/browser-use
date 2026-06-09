@@ -1,6 +1,9 @@
 # browser-use — drive your real, logged-in Chrome from the CLI
 
-> 🇨🇳 中文见 [README_CN.md](README_CN.md)
+<p align="center">
+  <a href="README.md"><img src="https://img.shields.io/badge/lang-English-blue?style=for-the-badge" alt="English"></a>
+  <a href="README_CN.md"><img src="https://img.shields.io/badge/lang-简体中文-lightgrey?style=for-the-badge" alt="简体中文"></a>
+</p>
 
 A small, **site-agnostic** command-line tool that attaches to your **existing,
 already-logged-in Chrome** over the Chrome DevTools Protocol (CDP, port 9222) and
